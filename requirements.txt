@@ -1,0 +1,35 @@
+# Core LLM and Agent Framework
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+langchain-community>=0.3.0
+
+# Vector Store
+chromadb>=0.5.0
+langchain-chroma>=0.1.0
+
+# Local Apple Silicon inference
+mlx>=0.22.0; platform_system == "Darwin" and platform_machine == "arm64"
+mlx-lm>=0.21.0; platform_system == "Darwin" and platform_machine == "arm64"
+
+# Local Hugging Face embeddings
+transformers>=4.46.0,<6.0.0
+torch>=2.5.0
+
+# PDF Processing
+pypdf>=4.0.0
+pdfplumber>=0.11.0
+
+# Web Interface
+streamlit>=1.38.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# For table extraction from PDFs
+tabula-py>=2.9.0
+pandas>=2.0.0
+rank-bm25>=0.2.2
